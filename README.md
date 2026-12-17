@@ -1,2 +1,3 @@
 # tuxfetch
-[preview](https://github.com/akettunen/tuxfetch/main/preview/preview_tuxfetch.png)
+
+<img src="https://github.com/akettunen/tuxfetch/blob/main/preview/preview_tuxfetch.png?raw=true" alt="preview">
