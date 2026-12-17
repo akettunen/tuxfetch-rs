@@ -23,5 +23,5 @@ Usage:
 tuxfetchrs
 ```
 
-## Licence
-+ See [Licence](https://github.com/akettunen/tuxfetch/blob/main/LICENSE)
+## Copyright (C) akettunen 2026
+[Licence](https://github.com/akettunen/tuxfetch/blob/main/LICENSE)
