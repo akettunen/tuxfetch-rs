@@ -146,7 +146,7 @@ fn clogo() -> [String; 7] {
         format!("{BLACK}  //   \\ \\    {RESET}"),
         format!("{BLACK} (|     | )   {RESET}"),
         format!("{BLACK}/'\\_   _/`\\   {RESET}"),
-        format!("{YELLOW}\\___)=(___/{BLACK}  {RESET}"),
+        format!("{YELLOW}\\___){BLACK}={YELLOW}(___/{BLACK}  {RESET}"),
     ]
 }
 
