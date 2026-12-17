@@ -7,7 +7,7 @@ use std::{
 
 // colours
 const ORANGE: &str = "\x1b[1;38;2;255;165;0m";
-const BLACK: &str = "\x1b[1;38;2;0;0;0m";
+const BLACK: &str = "\x1b[1;38;2;35;35;35m";
 const YELLOW: &str = "\x1b[1;38;2;255;190;0m";
 const WHITE: &str = "\x1b[1;38;2;255;255;255m";
 const GREY: &str = "\x1b[1;38;2;128;128;128m";
