@@ -7,7 +7,7 @@
 
 <img width="12" height="12" alt="rust" src="https://github.com/rust-lang/rust-artwork/raw/main/logo/rusty/rust-logo-512x512.png" /> [Rust](https://rust-lang.org/)
 
-+ [Cargo](https://doc.rust-lang.org/cargo/)
+<img width="12" height="12" alt="rust" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fdoc.rust-lang.org%2Fcargo%2Fimages%2FCargo-Logo-Small.png&f=1&nofb=1&ipt=049037be991613b2d43887634061025967fedd8b6844cedd5c3d9a907a5b2c6c&ipo=images" /> [Cargo](https://doc.rust-lang.org/cargo/)
 
 ## Installation
 
