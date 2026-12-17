@@ -13,12 +13,15 @@
 
 Installation:
 ```
-git clone https://github.com/akettunen/tuxfetch.git
-cd tuxfetch
+git clone https://github.com/akettunen/tuxfetch-rs.git
+cd tuxfetch-rs
 cargo build --release
-sudo install -Dm755 target/release/tuxfetch /usr/local/bin/tuxfetch
+sudo install -Dm755 target/release/tuxfetch-rs /usr/local/bin/tuxfetchrs
 ```
 Usage:
 ```
-tuxfetch
+tuxfetchrs
 ```
+
+## Licence
++ See [Licence](https://github.com/akettunen/tuxfetch/blob/main/LICENSE)
