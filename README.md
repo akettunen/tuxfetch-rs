@@ -24,4 +24,4 @@ tuxfetchrs
 ```
 
 ## Copyright (C) akettunen 2026
-+ Project is under [MIT Licence](https://github.com/akettunen/tuxfetch/blob/main/LICENSE)
++ Project is under [MIT Licence](https://github.com/akettunen/tuxfetch/blob/main/LICENSE)...
